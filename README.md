@@ -4,22 +4,22 @@ fluent logger for laravel
 
 [fluentd](http://www.fluentd.org/)
 
-[![Tests](https://github.com/ytake/Laravel-FluentLogger/actions/workflows/php.yml/badge.svg?branch=main)](https://github.com/ytake/Laravel-FluentLogger/actions/workflows/php.yml)
-[![Coverage Status](http://img.shields.io/coveralls/ytake/Laravel-FluentLogger/master.svg?style=flat-square)](https://coveralls.io/r/ytake/Laravel-FluentLogger?branch=master)
-[![Scrutinizer Code Quality](http://img.shields.io/scrutinizer/g/ytake/Laravel-FluentLogger.svg?style=flat)](https://scrutinizer-ci.com/g/ytake/Laravel-FluentLogger/?branch=master)
+This is a fork of [ytake/Laravel-FluentLogger](https://github.com/ytake/Laravel-FluentLogger) by Yuuki Takezawa, with Laravel 13 support
+(based on [ytake/Laravel-FluentLogger#60](https://github.com/ytake/Laravel-FluentLogger/pull/60) by Karl Pierce).
+The PHP namespace is unchanged, so it is a drop-in replacement for `ytake/laravel-fluent-logger`.
 
-[![License](http://img.shields.io/packagist/l/ytake/laravel-fluent-logger.svg?style=flat-square)](https://packagist.org/packages/ytake/laravel-fluent-logger)
-[![Latest Version](http://img.shields.io/packagist/v/ytake/laravel-fluent-logger.svg?style=flat-square)](https://packagist.org/packages/ytake/laravel-fluent-logger)
-[![Total Downloads](http://img.shields.io/packagist/dt/ytake/laravel-fluent-logger.svg?style=flat-square)](https://packagist.org/packages/ytake/laravel-fluent-logger)
+
+[![License](http://img.shields.io/packagist/l/gclsgithub/laravel-fluent-logger.svg?style=flat-square)](https://packagist.org/packages/gclsgithub/laravel-fluent-logger)
+[![Latest Version](http://img.shields.io/packagist/v/gclsgithub/laravel-fluent-logger.svg?style=flat-square)](https://packagist.org/packages/gclsgithub/laravel-fluent-logger)
+[![Total Downloads](http://img.shields.io/packagist/dt/gclsgithub/laravel-fluent-logger.svg?style=flat-square)](https://packagist.org/packages/gclsgithub/laravel-fluent-logger)
 
 ## Versions
 
-| Framework               | Library                         |
-|-------------------------|---------------------------------|
-| Laravel / Lumen < v10   | ytake/laravel-fluent-logger: ^5 |
-| Laravel / Lumen    v10  | ytake/laravel-fluent-logger: ^6 |
-| Laravel / Lumen    v11  | ytake/laravel-fluent-logger: ^7 |
-| Laravel / Lumen  >= v12 | ytake/laravel-fluent-logger: ^8 |
+| Framework              | Library                                |
+|------------------------|----------------------------------------|
+| Laravel / Lumen < v10  | ytake/laravel-fluent-logger: ^5        |
+| Laravel / Lumen v10    | ytake/laravel-fluent-logger: ^6        |
+| Laravel v11, v12, v13  | gclsgithub/laravel-fluent-logger: ^8.1 |
 
 
 ## usage
@@ -28,14 +28,14 @@ fluent logger for laravel
 Require this package with Composer
 
 ```bash
-$ composer require ytake/laravel-fluent-logger
+$ composer require gclsgithub/laravel-fluent-logger
 ```
 
 or composer.json
 
 ```json
 "require": {
-  "ytake/laravel-fluent-logger": "^8.0"
+  "gclsgithub/laravel-fluent-logger": "^8.1"
 },
 ```
 
@@ -84,7 +84,7 @@ $app->register(\Ytake\LaravelFluent\LumenLogServiceProvider::class);
 Lumen will use your copy of the configuration file if you copy and paste one of the files into a config directory within your project root.
 
 ```bash
-cp vendor/ytake/laravel-fluent-logger/src/config/fluent.php config/
+cp vendor/gclsgithub/laravel-fluent-logger/src/config/fluent.php config/
 ```
 
 ### Config
